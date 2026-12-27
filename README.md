@@ -42,7 +42,13 @@ A collection of my C programming practice programs and coding exercises.
 ## 🌐 Connect With Me
 
 - GitHub: [@nikkuprograms](https://github.com/nikkuprograms)
+- LinkedIn: [@Nikku anand](https://www.linkedin.com/in/nikku-anand-165491445?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+## 📊 GitHub Statistics
 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=nikkuprograms&show_icons=true&theme=tokyonight" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nikkuprograms&layout=compact&theme=tokyonight" width="48%" />
+</p>
 ---
 
 <p align="center">
